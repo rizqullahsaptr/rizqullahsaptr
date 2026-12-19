@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="492" height="265" viewBox="0 0 492 265" font-family="Arial,Helvetica,sans-serif">
+<title>Setahun hingga 19 Desember 2026. 33 kontribusi, 26 commit, 12 hari aktif, maksimal 3 hari berturut-turut.</title>
+<rect x="1" y="1" width="490" height="263" rx="13" fill="#0d1522" stroke="#28374b" stroke-width="1.5"/>
+<text x="26" y="42" font-weight="700" text-anchor="start" font-size="24" fill="#edf5ff">Setahun terakhir</text>
+<text x="26" y="72" font-weight="400" text-anchor="start" font-size="17" fill="#a2b4ca">Hingga 19 Desember 2026</text>
+<text x="26" y="117" font-weight="400" text-anchor="start" font-size="19" fill="#c5d2e5">Kontribusi</text>
+<text x="464" y="117" font-weight="700" text-anchor="end" font-size="21" fill="#79baff">33</text>
+<text x="26" y="155" font-weight="400" text-anchor="start" font-size="19" fill="#c5d2e5">Commit</text>
+<text x="464" y="155" font-weight="700" text-anchor="end" font-size="21" fill="#edf5ff">26</text>
+<text x="26" y="193" font-weight="400" text-anchor="start" font-size="19" fill="#c5d2e5">Hari aktif</text>
+<text x="464" y="193" font-weight="700" text-anchor="end" font-size="21" fill="#edf5ff">12</text>
+<text x="26" y="231" font-weight="400" text-anchor="start" font-size="19" fill="#c5d2e5">Rentetan terpanjang</text>
+<text x="464" y="231" font-weight="700" text-anchor="end" font-size="21" fill="#edf5ff">3 hari</text>
+</svg>

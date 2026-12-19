@@ -1,0 +1,44 @@
+name: Update profile statistics
+
+on:
+  schedule:
+    - cron: '17 0 * * *' # 07.17 WIB
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/profile-stats.yml'
+      - 'scripts/update-profile.mjs'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-statistics
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'rizqullahsaptr/rizqullahsaptr' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Generate statistics and charts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/update-profile.mjs
+
+      - name: Publish changes with the GitHub Actions bot
+        run: |
+          git add -- README.md assets/github.svg assets/bahasa.svg assets/kontribusi.svg assets/kontribusi-mobile.svg
+          if git diff --cached --quiet; then
+            echo "Statistics are up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh GitHub profile statistics"
+          git push origin HEAD
