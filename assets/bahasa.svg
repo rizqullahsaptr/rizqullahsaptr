@@ -1,30 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="492" height="265" viewBox="0 0 492 265" font-family="Arial,Helvetica,sans-serif">
-<title>Ukuran kode di 7 repo publik. Dart 60,9%, JavaScript 7,1%, PHP 5,9%, HTML 5,3%, Python 4,7%, Lainnya 16,1%</title>
+<title>Ukuran kode di 8 repo publik. Dart 60,5%, JavaScript 7,7%, PHP 5,9%, HTML 5,2%, Python 4,6%, Lainnya 16,0%</title>
 <rect x="1" y="1" width="490" height="263" rx="13" fill="#0d1522" stroke="#28374b" stroke-width="1.5"/>
 <text x="26" y="42" font-weight="700" text-anchor="start" font-size="24" fill="#edf5ff">Bahasa pemrograman</text>
-<text x="26" y="72" font-weight="400" text-anchor="start" font-size="17" fill="#a2b4ca">Ukuran kode di 7 repo publik</text>
-<rect x="26.00" y="96" width="267.88" height="13" fill="#53a6ff"/>
+<text x="26" y="72" font-weight="400" text-anchor="start" font-size="17" fill="#a2b4ca">Ukuran kode di 8 repo publik</text>
+<rect x="26.00" y="96" width="266.24" height="13" fill="#53a6ff"/>
 <circle cx="32" cy="147" r="6" fill="#53a6ff"/>
 <text x="50" y="153" font-weight="400" text-anchor="start" font-size="18" fill="#edf5ff">Dart</text>
-<text x="225" y="153" font-weight="400" text-anchor="end" font-size="18" fill="#a2b4ca">60,9%</text>
-<rect x="293.88" y="96" width="31.35" height="13" fill="#f9d965"/>
+<text x="225" y="153" font-weight="400" text-anchor="end" font-size="18" fill="#a2b4ca">60,5%</text>
+<rect x="292.24" y="96" width="33.86" height="13" fill="#f9d965"/>
 <circle cx="271" cy="147" r="6" fill="#f9d965"/>
 <text x="289" y="153" font-weight="400" text-anchor="start" font-size="18" fill="#edf5ff">JavaScript</text>
-<text x="464" y="153" font-weight="400" text-anchor="end" font-size="18" fill="#a2b4ca">7,1%</text>
-<rect x="325.23" y="96" width="26.05" height="13" fill="#a4a4ff"/>
+<text x="464" y="153" font-weight="400" text-anchor="end" font-size="18" fill="#a2b4ca">7,7%</text>
+<rect x="326.09" y="96" width="25.89" height="13" fill="#a4a4ff"/>
 <circle cx="32" cy="186" r="6" fill="#a4a4ff"/>
 <text x="50" y="192" font-weight="400" text-anchor="start" font-size="18" fill="#edf5ff">PHP</text>
 <text x="225" y="192" font-weight="400" text-anchor="end" font-size="18" fill="#a2b4ca">5,9%</text>
-<rect x="351.28" y="96" width="23.20" height="13" fill="#fa8468"/>
+<rect x="351.98" y="96" width="23.06" height="13" fill="#fa8468"/>
 <circle cx="271" cy="186" r="6" fill="#fa8468"/>
 <text x="289" y="192" font-weight="400" text-anchor="start" font-size="18" fill="#edf5ff">HTML</text>
-<text x="464" y="192" font-weight="400" text-anchor="end" font-size="18" fill="#a2b4ca">5,3%</text>
-<rect x="374.48" y="96" width="20.55" height="13" fill="#5fcac0"/>
+<text x="464" y="192" font-weight="400" text-anchor="end" font-size="18" fill="#a2b4ca">5,2%</text>
+<rect x="375.04" y="96" width="20.43" height="13" fill="#5fcac0"/>
 <circle cx="32" cy="225" r="6" fill="#5fcac0"/>
 <text x="50" y="231" font-weight="400" text-anchor="start" font-size="18" fill="#edf5ff">Python</text>
-<text x="225" y="231" font-weight="400" text-anchor="end" font-size="18" fill="#a2b4ca">4,7%</text>
-<rect x="395.04" y="96" width="70.96" height="13" fill="#7589a8"/>
+<text x="225" y="231" font-weight="400" text-anchor="end" font-size="18" fill="#a2b4ca">4,6%</text>
+<rect x="395.47" y="96" width="70.53" height="13" fill="#7589a8"/>
 <circle cx="271" cy="225" r="6" fill="#7589a8"/>
 <text x="289" y="231" font-weight="400" text-anchor="start" font-size="18" fill="#edf5ff">Lainnya</text>
-<text x="464" y="231" font-weight="400" text-anchor="end" font-size="18" fill="#a2b4ca">16,1%</text>
+<text x="464" y="231" font-weight="400" text-anchor="end" font-size="18" fill="#a2b4ca">16,0%</text>
 </svg>
