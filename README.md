@@ -67,14 +67,14 @@ Di proyek tim ini, dosen membuka sesi kelas dan mahasiswa memasukkan kode enam k
 
 <!-- profile-stats:start -->
 <p align="center">
-  <img src="assets/github.svg" width="394" alt="Setahun hingga 19 Desember 2026. 35 kontribusi, 27 commit, 12 hari aktif, maksimal 3 hari berturut-turut.">
+  <img src="assets/github.svg" width="394" alt="Setahun hingga 20 Desember 2026. 35 kontribusi, 27 commit, 12 hari aktif, maksimal 3 hari berturut-turut.">
   <img src="assets/bahasa.svg" width="394" alt="Ukuran kode di 8 repo publik. Dart 60,5%, JavaScript 7,7%, PHP 5,9%, HTML 5,2%, Python 4,6%, Lainnya 16,0%">
 </p>
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/kontribusi-mobile.svg">
-  <img src="assets/kontribusi.svg" width="1000" alt="22 kontribusi dari 21 Oktober 2026 sampai 19 Desember 2026">
+  <img src="assets/kontribusi.svg" width="1000" alt="22 kontribusi dari 22 Oktober 2026 sampai 20 Desember 2026">
 </picture>
 
-<sub>Data GitHub per 19 Desember 2026 &nbsp; · &nbsp; [Semua repositori](https://github.com/rizqullahsaptr?tab=repositories) &nbsp; · &nbsp; [Ikon dari Devicon](https://github.com/devicons/devicon)</sub>
+<sub>Data GitHub per 20 Desember 2026 &nbsp; · &nbsp; [Semua repositori](https://github.com/rizqullahsaptr?tab=repositories) &nbsp; · &nbsp; [Ikon dari Devicon](https://github.com/devicons/devicon)</sub>
 <!-- profile-stats:end -->
