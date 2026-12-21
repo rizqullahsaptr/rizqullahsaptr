@@ -24,27 +24,27 @@
 @keyframes accent{0%,10%,100%{transform:scaleY(1)}5%{transform:scaleY(1.55)}}}</style>
 <text x="22" y="33" font-weight="700" text-anchor="start" font-size="18" class="ink">Bahasa pemrograman</text>
 <text x="810" y="33" font-weight="400" text-anchor="end" font-size="14" class="muted">Ukuran kode di 8 repositori publik</text>
-<rect class="segment" style="animation-delay:0s" x="22.00" y="51" width="476.81" height="10" fill="#00b4ab"/>
+<rect class="segment" style="animation-delay:0s" x="22.00" y="51" width="476.57" height="10" fill="#00b4ab"/>
 <circle cx="28" cy="88" r="5" fill="#00b4ab"/>
 <text x="42" y="93" font-weight="400" text-anchor="start" font-size="15" class="ink">Dart</text>
 <text x="256" y="93" font-weight="500" text-anchor="end" font-size="15" class="muted">60,5%</text>
-<rect class="segment" style="animation-delay:0.48s" x="498.81" y="51" width="60.63" height="10" fill="#f1e05a"/>
+<rect class="segment" style="animation-delay:0.48s" x="498.57" y="51" width="60.99" height="10" fill="#f1e05a"/>
 <circle cx="304" cy="88" r="5" fill="#f1e05a"/>
 <text x="318" y="93" font-weight="400" text-anchor="start" font-size="15" class="ink">JavaScript</text>
 <text x="532" y="93" font-weight="500" text-anchor="end" font-size="15" class="muted">7,7%</text>
-<rect class="segment" style="animation-delay:0.96s" x="559.44" y="51" width="46.36" height="10" fill="#8585bc"/>
+<rect class="segment" style="animation-delay:0.96s" x="559.56" y="51" width="46.34" height="10" fill="#8585bc"/>
 <circle cx="580" cy="88" r="5" fill="#8585bc"/>
 <text x="594" y="93" font-weight="400" text-anchor="start" font-size="15" class="ink">PHP</text>
 <text x="808" y="93" font-weight="500" text-anchor="end" font-size="15" class="muted">5,9%</text>
-<rect class="segment" style="animation-delay:1.44s" x="605.80" y="51" width="41.30" height="10" fill="#e34c26"/>
+<rect class="segment" style="animation-delay:1.44s" x="605.90" y="51" width="41.28" height="10" fill="#e34c26"/>
 <circle cx="28" cy="119" r="5" fill="#e34c26"/>
 <text x="42" y="124" font-weight="400" text-anchor="start" font-size="15" class="ink">HTML</text>
 <text x="256" y="124" font-weight="500" text-anchor="end" font-size="15" class="muted">5,2%</text>
-<rect class="segment" style="animation-delay:1.92s" x="647.10" y="51" width="36.58" height="10" fill="#4388bc"/>
+<rect class="segment" style="animation-delay:1.92s" x="647.18" y="51" width="36.57" height="10" fill="#4388bc"/>
 <circle cx="304" cy="119" r="5" fill="#4388bc"/>
 <text x="318" y="124" font-weight="400" text-anchor="start" font-size="15" class="ink">Python</text>
 <text x="532" y="124" font-weight="500" text-anchor="end" font-size="15" class="muted">4,6%</text>
-<rect class="segment" style="animation-delay:2.4s" x="683.69" y="51" width="126.31" height="10" fill="#86919f"/>
+<rect class="segment" style="animation-delay:2.4s" x="683.75" y="51" width="126.25" height="10" fill="#86919f"/>
 <circle cx="580" cy="119" r="5" fill="#86919f"/>
 <text x="594" y="124" font-weight="400" text-anchor="start" font-size="15" class="ink">Lainnya</text>
 <text x="808" y="124" font-weight="500" text-anchor="end" font-size="15" class="muted">16,0%</text>
