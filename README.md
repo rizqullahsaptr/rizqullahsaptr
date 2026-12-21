@@ -77,7 +77,7 @@ Simulasi Fuzzy Mamdani yang menghitung prioritas berdasarkan jumlah komputer ter
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/kontribusi-mobile.svg">
-  <img src="assets/kontribusi.svg" width="100%" alt="22 kontribusi dari 23 Oktober 2026 sampai 21 Desember 2026">
+  <img src="assets/kontribusi.svg" width="100%" alt="23 kontribusi dari 23 Oktober 2026 sampai 21 Desember 2026">
 </picture>
 
 <sub>Data GitHub per 21 Desember 2026 &nbsp; ·&nbsp; [Lihat semua repositori](https://github.com/rizqullahsaptr?tab=repositories)</sub>
