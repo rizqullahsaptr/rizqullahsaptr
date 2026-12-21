@@ -33,7 +33,7 @@ jobs:
 
       - name: Publish changes with the GitHub Actions bot
         run: |
-          git add -- README.md assets/github.svg assets/bahasa.svg assets/kontribusi.svg assets/kontribusi-mobile.svg
+          git add -- README.md assets/languages.svg assets/bahasa.svg assets/kontribusi.svg assets/kontribusi-mobile.svg
           if git diff --cached --quiet; then
             echo "Statistics are up to date."
             exit 0

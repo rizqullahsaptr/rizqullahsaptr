@@ -1,20 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="492" height="252" viewBox="0 0 492 252" font-family="Arial,Helvetica,sans-serif">
-<title>22 kontribusi dari 22 Oktober 2026 sampai 20 Desember 2026</title>
-<rect x="1" y="1" width="490" height="250" rx="13" fill="#0d1522" stroke="#28374b" stroke-width="1.5"/>
-<text x="22" y="38" font-weight="700" text-anchor="start" font-size="24" fill="#edf5ff">Kontribusi harian</text>
-<text x="22" y="68" font-weight="400" text-anchor="start" font-size="18" fill="#a2b4ca">22 kontribusi dalam 60 hari</text>
-<path d="M45 197H468" stroke="#304158" stroke-dasharray="3 5"/>
-<text x="36" y="203" font-weight="400" text-anchor="end" font-size="16" fill="#a2b4ca">0</text>
-<path d="M45 161H468" stroke="#304158" stroke-dasharray="3 5"/>
-<text x="36" y="167" font-weight="400" text-anchor="end" font-size="16" fill="#a2b4ca">2</text>
-<path d="M45 125H468" stroke="#304158" stroke-dasharray="3 5"/>
-<text x="36" y="131" font-weight="400" text-anchor="end" font-size="16" fill="#a2b4ca">4</text>
-<path d="M45 89H468" stroke="#304158" stroke-dasharray="3 5"/>
-<text x="36" y="95" font-weight="400" text-anchor="end" font-size="16" fill="#a2b4ca">6</text>
-<text x="45" y="229" font-weight="400" text-anchor="start" font-size="16" fill="#a2b4ca">22 Okt</text>
-<text x="188" y="229" font-weight="400" text-anchor="middle" font-size="16" fill="#a2b4ca">11 Nov</text>
-<text x="325" y="229" font-weight="400" text-anchor="middle" font-size="16" fill="#a2b4ca">30 Nov</text>
-<text x="468" y="229" font-weight="400" text-anchor="end" font-size="16" fill="#a2b4ca">20 Des</text>
-<polygon points="45,197 52,197 59,197 67,197 74,197 81,197 88,179 95,125 102,161 110,197 117,197 124,197 131,197 138,197 145,197 153,197 160,197 167,197 174,197 181,197 188,197 196,197 203,197 210,197 217,197 224,197 231,197 239,197 246,197 253,197 260,197 267,197 274,197 282,197 289,197 296,197 303,197 310,197 317,197 325,197 332,197 339,197 346,197 353,197 360,197 368,197 375,197 382,161 389,161 396,197 403,161 411,197 418,197 425,107 432,197 439,197 446,197 454,197 461,125 468,197 468,197 45,197" fill="#235ba1" opacity=".62"/>
-<polyline points="45,197 52,197 59,197 67,197 74,197 81,197 88,179 95,125 102,161 110,197 117,197 124,197 131,197 138,197 145,197 153,197 160,197 167,197 174,197 181,197 188,197 196,197 203,197 210,197 217,197 224,197 231,197 239,197 246,197 253,197 260,197 267,197 274,197 282,197 289,197 296,197 303,197 310,197 317,197 325,197 332,197 339,197 346,197 353,197 360,197 368,197 375,197 382,161 389,161 396,197 403,161 411,197 418,197 425,107 432,197 439,197 446,197 454,197 461,125 468,197" stroke="#6eb6ff" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<title>22 kontribusi dari 23 Oktober 2026 sampai 21 Desember 2026</title>
+<style>
+  .panel { fill:#0d1117; stroke:#30363d }
+  .ink { fill:#eef4fc }
+  .muted { fill:#aebdd1 }
+  .accent, .point { fill:#46ded5 }
+  .grid { stroke:#354054 }
+  .trace { stroke:#46ded5 }
+  .area { fill:#133e40 }
+  @media (prefers-color-scheme: light) {
+    .panel { fill:#f6f8fb; stroke:#d1d9e4 }
+    .ink { fill:#182437 }
+    .muted { fill:#43546c }
+    .accent, .point { fill:#006c68 }
+    .grid { stroke:#cbd6e3 }
+    .trace { stroke:#006c68 }
+    .area { fill:#c2eae5 }
+  }
+</style>
+<rect class="panel" x="1" y="1" width="490" height="250" rx="9"/>
+<text x="22" y="38" font-weight="700" text-anchor="start" font-size="24" class="ink">Kontribusi harian</text>
+<text x="22" y="68" font-weight="400" text-anchor="start" font-size="20" class="muted">22 kontribusi dalam 60 hari</text>
+<path class="grid" d="M45 197H468" stroke-dasharray="3 5"/>
+<text x="36" y="203" font-weight="400" text-anchor="end" font-size="19" class="muted">0</text>
+<path class="grid" d="M45 161H468" stroke-dasharray="3 5"/>
+<text x="36" y="167" font-weight="400" text-anchor="end" font-size="19" class="muted">2</text>
+<path class="grid" d="M45 125H468" stroke-dasharray="3 5"/>
+<text x="36" y="131" font-weight="400" text-anchor="end" font-size="19" class="muted">4</text>
+<path class="grid" d="M45 89H468" stroke-dasharray="3 5"/>
+<text x="36" y="95" font-weight="400" text-anchor="end" font-size="19" class="muted">6</text>
+<text x="45" y="229" font-weight="400" text-anchor="start" font-size="20" class="muted">23 Okt</text>
+<text x="188" y="229" font-weight="400" text-anchor="middle" font-size="20" class="muted">12 Nov</text>
+<text x="325" y="229" font-weight="400" text-anchor="middle" font-size="20" class="muted">1 Des</text>
+<text x="468" y="229" font-weight="400" text-anchor="end" font-size="20" class="muted">21 Des</text>
+<polygon class="area" points="45,197 52,197 59,197 67,197 74,197 81,179 88,125 95,161 102,197 110,197 117,197 124,197 131,197 138,197 145,197 153,197 160,197 167,197 174,197 181,197 188,197 196,197 203,197 210,197 217,197 224,197 231,197 239,197 246,197 253,197 260,197 267,197 274,197 282,197 289,197 296,197 303,197 310,197 317,197 325,197 332,197 339,197 346,197 353,197 360,197 368,197 375,161 382,161 389,197 396,161 403,197 411,197 418,107 425,197 432,197 439,197 446,197 454,125 461,197 468,197 468,197 45,197" opacity=".65"/>
+<polyline class="trace" points="45,197 52,197 59,197 67,197 74,197 81,179 88,125 95,161 102,197 110,197 117,197 124,197 131,197 138,197 145,197 153,197 160,197 167,197 174,197 181,197 188,197 196,197 203,197 210,197 217,197 224,197 231,197 239,197 246,197 253,197 260,197 267,197 274,197 282,197 289,197 296,197 303,197 310,197 317,197 325,197 332,197 339,197 346,197 353,197 360,197 368,197 375,161 382,161 389,197 396,161 403,197 411,197 418,107 425,197 432,197 439,197 446,197 454,125 461,197 468,197" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<style>
+@media(prefers-reduced-motion:no-preference){
+.sweep{animation:scan 12s linear infinite;stroke:#adfff5;stroke-width:4;stroke-dasharray:5 110}
+@media(prefers-color-scheme:light){.sweep{stroke:#00aaa1}}
+@keyframes scan{0%,39%{stroke-dashoffset:6}91%,100%{stroke-dashoffset:-101}}
+}</style><polyline class="sweep" pathLength="100" fill="none" stroke-linejoin="round" points="45,197 52,197 59,197 67,197 74,197 81,179 88,125 95,161 102,197 110,197 117,197 124,197 131,197 138,197 145,197 153,197 160,197 167,197 174,197 181,197 188,197 196,197 203,197 210,197 217,197 224,197 231,197 239,197 246,197 253,197 260,197 267,197 274,197 282,197 289,197 296,197 303,197 310,197 317,197 325,197 332,197 339,197 346,197 353,197 360,197 368,197 375,161 382,161 389,197 396,161 403,197 411,197 418,107 425,197 432,197 439,197 446,197 454,125 461,197 468,197"/>
 </svg>
