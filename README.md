@@ -1,12 +1,12 @@
-<picture><source media="(max-width: 650px)" srcset="assets/profile-hp.svg"><img width="100%" src="assets/profile.svg" alt="Muhammad Rizqullah Saputra · Teknik Informatika · Sela, direktori 69 tempat di 13 kawasan"></picture>
+<picture><source media="(max-width: 650px)" srcset="assets/profile-hp.svg"><img width="100%" src="assets/profile.svg" alt="Muhammad Rizqullah Saputra · Aplikasi mobile dan web · Sela, direktori 69 tempat di 13 kawasan"></picture>
 
 <p align="center"><a href="#tentang-saya">Profil</a> · <a href="#proyek">Proyek</a> · <a href="#tech-stack--tools">Tech Stack</a> · <a href="#aktivitas-github">GitHub</a></p>
 
 ## Tentang saya
 
-Saya **Putra**, mahasiswa Teknik Informatika. Saya mengembangkan aplikasi mobile dan web untuk kebutuhan di sekitar kampus.
+Saya **Putra**. Saya membangun aplikasi mobile dan web, mulai dari antarmuka Flutter hingga layanan backend dengan Node.js dan Python.
 
-Saya membuat **Sela** untuk membantu mahasiswa di Malang mencari tempat belajar sendiri atau bersama kelompok.
+Di **Sela**, saya menggabungkan katalog tempat belajar, peta, dan pengingat kunjungan dalam satu aplikasi Android.
 
 ## Proyek
 
@@ -15,18 +15,27 @@ Saya membuat **Sela** untuk membantu mahasiswa di Malang mencari tempat belajar 
 
 <picture><source media="(max-width: 650px)" srcset="assets/sela-hp.svg"><img width="100%" src="assets/sela.svg" alt="Sela · Katalog, peta, dan pengingat"></picture>
 
-Sela memuat **69 tempat di 13 kawasan**. Pengguna bisa menyaring tempat berdasarkan kegiatan, melihat lokasi di peta, lalu menyimpan pilihan dan menjadwalkan pengingat kunjungan.
+Sela membantu mahasiswa memilih tempat untuk belajar sendiri atau diskusi kelompok. Dari halaman detail, pengguna bisa menyimpan tempat dan menjadwalkan pengingat belajar.
 
-- **Android** — Flutter menampilkan katalog dan peta.
-- **Layanan katalog** — Node.js menyediakan data tempat.
-- **Penyimpanan** — SQLite menyimpan akun, riwayat, dan ulasan.
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/sela-phone.jpg">
+  <img src="assets/sela-showcase.jpg" width="100%" alt="Tiga layar Sela di Android, dari beranda hingga penjadwalan pengingat.">
+</picture>
 
-[Lihat kode Sela ↗](https://github.com/rizqullahsaptr/sela-final)
+**Lihat layar asli**
+
+[Beranda](https://github.com/rizqullahsaptr/sela-final/blob/main/docs/bukti-progres-4/15-beranda-siap-demo.png) · [Detail](https://github.com/rizqullahsaptr/sela-final/blob/main/docs/bukti-progres-4/12-detail.png) · [Pengingat](https://github.com/rizqullahsaptr/sela-final/blob/main/docs/bukti-progres-4/13-pemilih-jadwal.png)
+
+Saya membangun antarmuka Android dengan **Flutter** dan layanan katalog dengan **Node.js**. Simpanan pribadi berada di perangkat, sedangkan **SQLite** di server menyimpan riwayat kunjungan dan ulasan per akun.
+
+[Lihat kode dan cara menjalankan Sela ↗](https://github.com/rizqullahsaptr/sela-final)
 
 </details>
 
 <details>
 <summary><strong>Kantin POS</strong> · Transaksi dan persediaan kantin</summary>
+
+<picture><source media="(max-width: 650px)" srcset="assets/kantin-hp.svg"><img width="100%" src="assets/kantin.svg" alt="Penjualan · Struk · Stok terkini"></picture>
 
 - Kasir mencatat penjualan dan mencetak struk. Pemilik dapat memeriksa stok dan laporan.
 - Rincian transaksi dan perubahan stok disimpan dalam satu operasi basis data.
@@ -39,6 +48,8 @@ Sela memuat **69 tempat di 13 kawasan**. Pengguna bisa menyaring tempat berdasar
 <details>
 <summary><strong>PresensiIN</strong> · Presensi perkuliahan dengan kode sesi</summary>
 
+<picture><source media="(max-width: 650px)" srcset="assets/presensi-hp.svg"><img width="100%" src="assets/presensi.svg" alt="Dosen membuka sesi, mahasiswa memasukkan kode enam karakter, lalu presensi tercatat."></picture>
+
 - Dalam proyek tim ini, dosen membuka sesi dan mahasiswa mengirim presensi dengan kode enam karakter.
 - Mahasiswa dapat melihat riwayatnya, sementara dosen dapat mengoreksi status kehadiran.
 
@@ -50,6 +61,8 @@ Sela memuat **69 tempat di 13 kawasan**. Pengguna bisa menyaring tempat berdasar
 <details>
 <summary><strong>Prioritas Lab</strong> · Simulasi antrean perbaikan komputer</summary>
 
+<picture><source media="(max-width: 650px)" srcset="assets/prioritas-hp.svg"><img width="100%" src="assets/prioritas.svg" alt="PC terdampak · Sisa waktu · Skor prioritas"></picture>
+
 Simulasi Fuzzy Mamdani yang menghitung prioritas berdasarkan jumlah komputer terdampak dan waktu yang tersisa sebelum praktikum. Hasilnya menampilkan skor dan aturan yang aktif.
 
 **Teknologi** · JavaScript, HTML, CSS<br>
@@ -58,13 +71,30 @@ Simulasi Fuzzy Mamdani yang menghitung prioritas berdasarkan jumlah komputer ter
 </details>
 
 <details>
-<summary><strong>Repositori lain</strong></summary>
+<summary><strong>Odoo ATK</strong> · Simulasi toko alat tulis</summary>
 
-- [Odoo ATK](https://github.com/rizqullahsaptr/odoo-atk-kelompok-10) · Simulasi penjualan dan persediaan toko alat tulis oleh Kelompok 10.
-- [Mobile Programming Practicum](https://github.com/rizqullahsaptr/Mobile-Programming-Practicum) · Dokumentasi dan kode praktikum Flutter, modul 1–11.
-- [CMLE-APP](https://github.com/rizqullahsaptr/CMLE-APP) · Aplikasi PHP dengan modul produk, kampanye, dan laporan.
+<picture><source media="(max-width: 650px)" srcset="assets/odoo-hp.svg"><img width="100%" src="assets/odoo.svg" alt="Produk ATK · Penjualan · Persediaan"></picture>
+
+Proyek tim Kelompok 10 untuk menyimulasikan penjualan alat tulis dan memantau persediaan di Odoo.
+
+[Lihat repositori Odoo ATK](https://github.com/rizqullahsaptr/odoo-atk-kelompok-10)
 
 </details>
+
+<details>
+<summary><strong>CMLE-APP</strong> · Pengelolaan produk dan kampanye</summary>
+
+<picture><source media="(max-width: 650px)" srcset="assets/cmle-hp.svg"><img width="100%" src="assets/cmle.svg" alt="Produk · Kampanye · Laporan"></picture>
+
+Aplikasi PHP dengan tiga modul untuk mengelola produk, kampanye, dan laporan.
+
+[Lihat repositori CMLE-APP](https://github.com/rizqullahsaptr/CMLE-APP)
+
+</details>
+
+### Praktikum
+
+[Mobile Programming Practicum](https://github.com/rizqullahsaptr/Mobile-Programming-Practicum) · Dokumentasi dan kode praktikum Flutter, modul 1–11.
 
 ## Tech Stack & Tools
 
