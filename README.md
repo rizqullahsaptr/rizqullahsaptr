@@ -37,11 +37,18 @@ Saya membangun antarmuka Android dengan **Flutter** dan layanan katalog dengan *
 
 <picture><source media="(max-width: 650px)" srcset="assets/kantin-hp.svg"><img width="100%" src="assets/kantin.svg" alt="Penjualan · Struk · Stok terkini"></picture>
 
-- Kasir mencatat penjualan dan mencetak struk. Pemilik dapat memeriksa stok dan laporan.
-- Rincian transaksi dan perubahan stok disimpan dalam satu operasi basis data.
+Kasir mencatat pesanan dan mencetak struk. Pemilik bisa melihat penjualan hari ini dan memeriksa stok yang perlu diisi ulang.
 
-**Teknologi** · Python, Flask, SQLite<br>
-[Lihat repositori Kantin POS](https://github.com/rizqullahsaptr/kantin-pos)
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/kantin-phone.jpg">
+  <img src="assets/kantin-showcase.jpg" width="100%" alt="Kantin POS dengan katalog kasir, struk penjualan, dan dashboard pemilik. Data demo.">
+</picture>
+
+**Layar aplikasi** · [Katalog](https://github.com/rizqullahsaptr/kantin-pos/blob/main/docs/screens/kasir.png) · [Struk](https://github.com/rizqullahsaptr/kantin-pos/blob/main/docs/screens/nota.png) · [Dashboard](https://github.com/rizqullahsaptr/kantin-pos/blob/main/docs/screens/pemilik.png)
+
+Saya menggunakan **Flask** untuk memeriksa ulang harga dan stok saat kasir menyimpan pesanan. **SQLite** mencatat penjualan, rincian barang, dan perubahan stok dalam satu transaksi. Kalau penyimpanan gagal, stok tetap seperti semula.
+
+[Lihat kode dan cara menjalankan Kantin POS ↗](https://github.com/rizqullahsaptr/kantin-pos)
 
 </details>
 
