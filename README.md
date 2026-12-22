@@ -77,10 +77,18 @@ Saat dosen membuka sesi, aplikasi mencatat daftar peserta saat itu. Mahasiswa ya
 
 <picture><source media="(max-width: 650px)" srcset="assets/prioritas-hp.svg"><img width="100%" src="assets/prioritas.svg" alt="PC terdampak · Sisa waktu · Skor prioritas"></picture>
 
-Simulasi Fuzzy Mamdani yang menghitung prioritas berdasarkan jumlah komputer terdampak dan waktu yang tersisa sebelum praktikum. Hasilnya menampilkan skor dan aturan yang aktif.
+Delapan komputer di Lab A bermasalah, sementara di Lab B hanya tiga. Lab B didahulukan karena praktikumnya mulai satu jam lagi. Kalau jadwal Lab A dimajukan dari 24 jam menjadi satu jam lagi, skornya naik dari **17,59** ke **62,08**, melewati Lab B yang mendapat **50,00**.
 
-**Teknologi** · JavaScript, HTML, CSS<br>
-[Lihat repositori Prioritas Lab](https://github.com/rizqullahsaptr/prioritas-lab)
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/prioritas-phone.jpg">
+  <img width="100%" src="assets/prioritas-showcase.jpg" alt="Saat praktikum Lab A semakin dekat, skornya naik dari 17,59 menjadi 62,08 dan melampaui Lab B.">
+</picture>
+
+**Layar aplikasi** · [24 jam](https://github.com/rizqullahsaptr/prioritas-lab/blob/main/docs/screens/awal-desktop.png) · [1 jam](https://github.com/rizqullahsaptr/prioritas-lab/blob/main/docs/screens/ubah-hp.png) · [Antrean dan aturan aktif](https://github.com/rizqullahsaptr/prioritas-lab/blob/main/docs/screens/antrean-desktop.png)
+
+Saya menggunakan **JavaScript** untuk menghitung skor dengan sembilan aturan Fuzzy Mamdani. Pilih satu kasus untuk melihat aturan yang aktif dan kurva pembentuk skornya.
+
+[Lihat kode dan cara menjalankan Prioritas Lab ↗](https://github.com/rizqullahsaptr/prioritas-lab)
 
 </details>
 
