@@ -97,9 +97,18 @@ Saya menggunakan **JavaScript** untuk menghitung skor dengan sembilan aturan Fuz
 
 <picture><source media="(max-width: 650px)" srcset="assets/odoo-hp.svg"><img width="100%" src="assets/odoo.svg" alt="Produk ATK · Penjualan · Persediaan"></picture>
 
-Proyek tim Kelompok 10 untuk menyimulasikan penjualan alat tulis dan memantau persediaan di Odoo.
+Pesanan berisi dua pulpen biru. Apa yang terjadi kalau petugas gudang memasukkan satu atau tiga? Modul **atk_guard** menolak keduanya. Setelah jumlahnya sesuai, Odoo mencatat pengiriman dan stok turun dari **45 ke 43 unit**.
 
-[Lihat repositori Odoo ATK](https://github.com/rizqullahsaptr/odoo-atk-kelompok-10)
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/odoo-phone.jpg">
+  <img width="100%" src="assets/odoo-showcase.jpg" alt="Odoo menandai pengiriman dua pulpen biru sebagai Done. Stok ATK-002 tersisa 43 unit.">
+</picture>
+
+**Layar Odoo dengan data simulasi** · [Validasi ditolak](https://github.com/rizqullahsaptr/odoo-atk-kelompok-10/blob/main/docs/screens/B28.jpg) · [Pengiriman selesai](https://github.com/rizqullahsaptr/odoo-atk-kelompok-10/blob/main/docs/screens/B30.jpg) · [Stok akhir](https://github.com/rizqullahsaptr/odoo-atk-kelompok-10/blob/main/docs/screens/B31.jpg)
+
+Bersama Kelompok 10, saya menggunakan **Python**, **Odoo Community 19**, dan **PostgreSQL** untuk menghubungkan pesanan, pengiriman, dan persediaan toko alat tulis.
+
+[Lihat kode dan cara menjalankan Odoo ATK ↗](https://github.com/rizqullahsaptr/odoo-atk-kelompok-10)
 
 </details>
 
