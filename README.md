@@ -57,11 +57,18 @@ Saya menggunakan **Flask** untuk memeriksa ulang harga dan stok saat kasir menyi
 
 <picture><source media="(max-width: 650px)" srcset="assets/presensi-hp.svg"><img width="100%" src="assets/presensi.svg" alt="Dosen membuka sesi, mahasiswa memasukkan kode enam karakter, lalu presensi tercatat."></picture>
 
-- Dalam proyek tim ini, dosen membuka sesi dan mahasiswa mengirim presensi dengan kode enam karakter.
-- Mahasiswa dapat melihat riwayatnya, sementara dosen dapat mengoreksi status kehadiran.
+Di PresensiIN 1.1.0, dosen mengelola peserta, pertemuan, dan rekap dalam satu kelas. Mahasiswa bergabung dengan kode kelas, lalu memakai kode sesi untuk mencatat kehadiran.
 
-**Teknologi** · Flutter, Firebase Authentication, Firebase Realtime Database<br>
-[Lihat repositori PresensiIN](https://github.com/rizqullahsaptr/presensi-mahasiswa-flutter)
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/presensi-phone.jpg">
+  <img src="assets/presensi-showcase.jpg" width="100%" alt="Layar PresensiIN untuk sesi aktif, input kode, dan konfirmasi kehadiran dengan data simulasi.">
+</picture>
+
+**Layar asli dengan data simulasi** · [Sesi aktif](https://github.com/rizqullahsaptr/presensi-mahasiswa-flutter/blob/38d9e7e4d7d25c60346829c9f456703021b385da/deliverables/screenshots/04-active-detail-code.png) · [Masukkan kode](https://github.com/rizqullahsaptr/presensi-mahasiswa-flutter/blob/38d9e7e4d7d25c60346829c9f456703021b385da/deliverables/screenshots/07-code-entry.png) · [Konfirmasi](https://github.com/rizqullahsaptr/presensi-mahasiswa-flutter/blob/38d9e7e4d7d25c60346829c9f456703021b385da/deliverables/screenshots/14-attendance-success.png)
+
+Saat dosen membuka sesi, aplikasi mencatat daftar peserta saat itu. Mahasiswa yang baru bergabung mulai dihitung dari pertemuan berikutnya. Tim kami menggunakan **Flutter**, **Provider**, dan **Firebase Realtime Database**.
+
+[Lihat kode dan cara menjalankan PresensiIN ↗](https://github.com/rizqullahsaptr/presensi-mahasiswa-flutter)
 
 </details>
 
