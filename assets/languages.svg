@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="832" height="150" viewBox="0 0 832 150" font-family="Arial,Helvetica,sans-serif">
-<title>Ukuran kode di 8 repositori publik. Dart 60,5%, JavaScript 7,7%, PHP 5,9%, HTML 5,2%, Python 4,6%, Lainnya 16,0%</title>
+<title>Ukuran kode di 8 repositori publik. Dart 64,3%, JavaScript 7,7%, PHP 5,2%, HTML 4,6%, Python 4,1%, Lainnya 14,1%</title>
 <style>
   .panel { fill:#0d1117; stroke:#30363d }
   .ink { fill:#eef4fc }
@@ -24,28 +24,28 @@
 @keyframes accent{0%,10%,100%{transform:scaleY(1)}5%{transform:scaleY(1.55)}}}</style>
 <text x="22" y="33" font-weight="700" text-anchor="start" font-size="18" class="ink">Bahasa pemrograman</text>
 <text x="810" y="33" font-weight="400" text-anchor="end" font-size="14" class="muted">Ukuran kode di 8 repositori publik</text>
-<rect class="segment" style="animation-delay:0s" x="22.00" y="51" width="476.57" height="10" fill="#00b4ab"/>
+<rect class="segment" style="animation-delay:0s" x="22.00" y="51" width="506.98" height="10" fill="#00b4ab"/>
 <circle cx="28" cy="88" r="5" fill="#00b4ab"/>
 <text x="42" y="93" font-weight="400" text-anchor="start" font-size="15" class="ink">Dart</text>
-<text x="256" y="93" font-weight="500" text-anchor="end" font-size="15" class="muted">60,5%</text>
-<rect class="segment" style="animation-delay:0.48s" x="498.57" y="51" width="60.99" height="10" fill="#f1e05a"/>
+<text x="256" y="93" font-weight="500" text-anchor="end" font-size="15" class="muted">64,3%</text>
+<rect class="segment" style="animation-delay:0.48s" x="528.98" y="51" width="60.71" height="10" fill="#f1e05a"/>
 <circle cx="304" cy="88" r="5" fill="#f1e05a"/>
 <text x="318" y="93" font-weight="400" text-anchor="start" font-size="15" class="ink">JavaScript</text>
 <text x="532" y="93" font-weight="500" text-anchor="end" font-size="15" class="muted">7,7%</text>
-<rect class="segment" style="animation-delay:0.96s" x="559.56" y="51" width="46.34" height="10" fill="#8585bc"/>
+<rect class="segment" style="animation-delay:0.96s" x="589.69" y="51" width="40.64" height="10" fill="#8585bc"/>
 <circle cx="580" cy="88" r="5" fill="#8585bc"/>
 <text x="594" y="93" font-weight="400" text-anchor="start" font-size="15" class="ink">PHP</text>
-<text x="808" y="93" font-weight="500" text-anchor="end" font-size="15" class="muted">5,9%</text>
-<rect class="segment" style="animation-delay:1.44s" x="605.90" y="51" width="41.28" height="10" fill="#e34c26"/>
+<text x="808" y="93" font-weight="500" text-anchor="end" font-size="15" class="muted">5,2%</text>
+<rect class="segment" style="animation-delay:1.44s" x="630.33" y="51" width="36.20" height="10" fill="#e34c26"/>
 <circle cx="28" cy="119" r="5" fill="#e34c26"/>
 <text x="42" y="124" font-weight="400" text-anchor="start" font-size="15" class="ink">HTML</text>
-<text x="256" y="124" font-weight="500" text-anchor="end" font-size="15" class="muted">5,2%</text>
-<rect class="segment" style="animation-delay:1.92s" x="647.18" y="51" width="36.57" height="10" fill="#4388bc"/>
+<text x="256" y="124" font-weight="500" text-anchor="end" font-size="15" class="muted">4,6%</text>
+<rect class="segment" style="animation-delay:1.92s" x="666.54" y="51" width="32.07" height="10" fill="#4388bc"/>
 <circle cx="304" cy="119" r="5" fill="#4388bc"/>
 <text x="318" y="124" font-weight="400" text-anchor="start" font-size="15" class="ink">Python</text>
-<text x="532" y="124" font-weight="500" text-anchor="end" font-size="15" class="muted">4,6%</text>
-<rect class="segment" style="animation-delay:2.4s" x="683.75" y="51" width="126.25" height="10" fill="#86919f"/>
+<text x="532" y="124" font-weight="500" text-anchor="end" font-size="15" class="muted">4,1%</text>
+<rect class="segment" style="animation-delay:2.4s" x="698.61" y="51" width="111.39" height="10" fill="#86919f"/>
 <circle cx="580" cy="119" r="5" fill="#86919f"/>
 <text x="594" y="124" font-weight="400" text-anchor="start" font-size="15" class="ink">Lainnya</text>
-<text x="808" y="124" font-weight="500" text-anchor="end" font-size="15" class="muted">16,0%</text>
+<text x="808" y="124" font-weight="500" text-anchor="end" font-size="15" class="muted">14,1%</text>
 </svg>

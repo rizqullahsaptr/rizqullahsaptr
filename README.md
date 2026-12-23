@@ -134,12 +134,12 @@ Aplikasi PHP dengan tiga modul untuk mengelola produk, kampanye, dan laporan.
 ## Aktivitas GitHub
 
 <!-- profile-stats:start -->
-<picture><source media="(max-width: 650px)" srcset="assets/bahasa.svg"><img width="100%" src="assets/languages.svg" alt="Ukuran kode di 8 repositori publik. Dart 60,5%, JavaScript 7,7%, PHP 5,9%, HTML 5,2%, Python 4,6%, Lainnya 16,0%"></picture>
+<picture><source media="(max-width: 650px)" srcset="assets/bahasa.svg"><img width="100%" src="assets/languages.svg" alt="Ukuran kode di 8 repositori publik. Dart 64,3%, JavaScript 7,7%, PHP 5,2%, HTML 4,6%, Python 4,1%, Lainnya 14,1%"></picture>
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/kontribusi-mobile.svg">
-  <img src="assets/kontribusi.svg" width="100%" alt="56 kontribusi dari 24 Oktober 2026 sampai 22 Desember 2026">
+  <img src="assets/kontribusi.svg" width="100%" alt="56 kontribusi dari 25 Oktober 2026 sampai 23 Desember 2026">
 </picture>
 
-<sub>Data GitHub per 22 Desember 2026 &nbsp; ·&nbsp; [Lihat semua repositori](https://github.com/rizqullahsaptr?tab=repositories)</sub>
+<sub>Data GitHub per 23 Desember 2026 &nbsp; ·&nbsp; [Lihat semua repositori](https://github.com/rizqullahsaptr?tab=repositories)</sub>
 <!-- profile-stats:end -->
