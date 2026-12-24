@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="245" viewBox="0 0 1000 245" font-family="Arial,Helvetica,sans-serif">
-<title>56 kontribusi dari 25 Oktober 2026 sampai 23 Desember 2026</title>
+<title>56 kontribusi dari 26 Oktober 2026 sampai 24 Desember 2026</title>
 <style>
   .panel { fill:#0d1117; stroke:#30363d }
   .ink { fill:#eef4fc }
@@ -29,32 +29,32 @@
 <text x="49" y="113" font-weight="400" text-anchor="end" font-size="16" class="muted">8</text>
 <path class="grid" d="M58 67H966" stroke-dasharray="3 5"/>
 <text x="49" y="73" font-weight="400" text-anchor="end" font-size="16" class="muted">12</text>
-<text x="58" y="219" font-weight="400" text-anchor="start" font-size="16" class="muted">25 Okt</text>
-<text x="243" y="219" font-weight="400" text-anchor="middle" font-size="16" class="muted">6 Nov</text>
-<text x="427" y="219" font-weight="400" text-anchor="middle" font-size="16" class="muted">18 Nov</text>
-<text x="597" y="219" font-weight="400" text-anchor="middle" font-size="16" class="muted">29 Nov</text>
-<text x="781" y="219" font-weight="400" text-anchor="middle" font-size="16" class="muted">11 Des</text>
-<text x="966" y="219" font-weight="400" text-anchor="end" font-size="16" class="muted">23 Des</text>
-<polygon class="area" points="58,187 73,187 89,187 104,177 120,147 135,167 150,187 166,187 181,187 197,187 212,187 227,187 243,187 258,187 273,187 289,187 304,187 320,187 335,67 350,177 366,187 381,117 397,187 412,177 427,187 443,187 458,187 474,187 489,187 504,187 520,187 535,187 550,187 566,187 581,187 597,187 612,187 627,187 643,187 658,187 674,187 689,187 704,187 720,187 735,167 751,167 766,187 781,167 797,187 812,187 827,137 843,187 858,187 874,187 889,187 904,147 920,187 935,177 951,67 966,187 966,187 58,187" opacity=".65"/>
-<polyline class="trace" points="58,187 73,187 89,187 104,177 120,147 135,167 150,187 166,187 181,187 197,187 212,187 227,187 243,187 258,187 273,187 289,187 304,187 320,187 335,67 350,177 366,187 381,117 397,187 412,177 427,187 443,187 458,187 474,187 489,187 504,187 520,187 535,187 550,187 566,187 581,187 597,187 612,187 627,187 643,187 658,187 674,187 689,187 704,187 720,187 735,167 751,167 766,187 781,167 797,187 812,187 827,137 843,187 858,187 874,187 889,187 904,147 920,187 935,177 951,67 966,187" stroke-width="3" stroke-linejoin="round" fill="none"/>
-<circle class="point" cx="104" cy="177" r="4"/>
-<circle class="point" cx="120" cy="147" r="4"/>
-<circle class="point" cx="135" cy="167" r="4"/>
-<circle class="point" cx="335" cy="67" r="4"/>
-<circle class="point" cx="350" cy="177" r="4"/>
-<circle class="point" cx="381" cy="117" r="4"/>
-<circle class="point" cx="412" cy="177" r="4"/>
+<text x="58" y="219" font-weight="400" text-anchor="start" font-size="16" class="muted">26 Okt</text>
+<text x="243" y="219" font-weight="400" text-anchor="middle" font-size="16" class="muted">7 Nov</text>
+<text x="427" y="219" font-weight="400" text-anchor="middle" font-size="16" class="muted">19 Nov</text>
+<text x="597" y="219" font-weight="400" text-anchor="middle" font-size="16" class="muted">30 Nov</text>
+<text x="781" y="219" font-weight="400" text-anchor="middle" font-size="16" class="muted">12 Des</text>
+<text x="966" y="219" font-weight="400" text-anchor="end" font-size="16" class="muted">24 Des</text>
+<polygon class="area" points="58,187 73,187 89,177 104,147 120,167 135,187 150,187 166,187 181,187 197,187 212,187 227,187 243,187 258,187 273,187 289,187 304,187 320,67 335,177 350,187 366,117 381,187 397,177 412,187 427,187 443,187 458,187 474,187 489,187 504,187 520,187 535,187 550,187 566,187 581,187 597,187 612,187 627,187 643,187 658,187 674,187 689,187 704,187 720,167 735,167 751,187 766,167 781,187 797,187 812,137 827,187 843,187 858,187 874,187 889,147 904,187 920,177 935,67 951,187 966,187 966,187 58,187" opacity=".65"/>
+<polyline class="trace" points="58,187 73,187 89,177 104,147 120,167 135,187 150,187 166,187 181,187 197,187 212,187 227,187 243,187 258,187 273,187 289,187 304,187 320,67 335,177 350,187 366,117 381,187 397,177 412,187 427,187 443,187 458,187 474,187 489,187 504,187 520,187 535,187 550,187 566,187 581,187 597,187 612,187 627,187 643,187 658,187 674,187 689,187 704,187 720,167 735,167 751,187 766,167 781,187 797,187 812,137 827,187 843,187 858,187 874,187 889,147 904,187 920,177 935,67 951,187 966,187" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<circle class="point" cx="89" cy="177" r="4"/>
+<circle class="point" cx="104" cy="147" r="4"/>
+<circle class="point" cx="120" cy="167" r="4"/>
+<circle class="point" cx="320" cy="67" r="4"/>
+<circle class="point" cx="335" cy="177" r="4"/>
+<circle class="point" cx="366" cy="117" r="4"/>
+<circle class="point" cx="397" cy="177" r="4"/>
+<circle class="point" cx="720" cy="167" r="4"/>
 <circle class="point" cx="735" cy="167" r="4"/>
-<circle class="point" cx="751" cy="167" r="4"/>
-<circle class="point" cx="781" cy="167" r="4"/>
-<circle class="point" cx="827" cy="137" r="4"/>
-<circle class="point" cx="904" cy="147" r="4"/>
-<circle class="point" cx="935" cy="177" r="4"/>
-<circle class="point" cx="951" cy="67" r="4"/>
+<circle class="point" cx="766" cy="167" r="4"/>
+<circle class="point" cx="812" cy="137" r="4"/>
+<circle class="point" cx="889" cy="147" r="4"/>
+<circle class="point" cx="920" cy="177" r="4"/>
+<circle class="point" cx="935" cy="67" r="4"/>
 <style>
 @media(prefers-reduced-motion:no-preference){
 .sweep{animation:scan 12s linear infinite;stroke:#adfff5;stroke-width:4;stroke-dasharray:5 110}
 @media(prefers-color-scheme:light){.sweep{stroke:#00aaa1}}
 @keyframes scan{0%,39%{stroke-dashoffset:6}91%,100%{stroke-dashoffset:-101}}
-}</style><polyline class="sweep" pathLength="100" fill="none" stroke-linejoin="round" points="58,187 73,187 89,187 104,177 120,147 135,167 150,187 166,187 181,187 197,187 212,187 227,187 243,187 258,187 273,187 289,187 304,187 320,187 335,67 350,177 366,187 381,117 397,187 412,177 427,187 443,187 458,187 474,187 489,187 504,187 520,187 535,187 550,187 566,187 581,187 597,187 612,187 627,187 643,187 658,187 674,187 689,187 704,187 720,187 735,167 751,167 766,187 781,167 797,187 812,187 827,137 843,187 858,187 874,187 889,187 904,147 920,187 935,177 951,67 966,187"/>
+}</style><polyline class="sweep" pathLength="100" fill="none" stroke-linejoin="round" points="58,187 73,187 89,177 104,147 120,167 135,187 150,187 166,187 181,187 197,187 212,187 227,187 243,187 258,187 273,187 289,187 304,187 320,67 335,177 350,187 366,117 381,187 397,177 412,187 427,187 443,187 458,187 474,187 489,187 504,187 520,187 535,187 550,187 566,187 581,187 597,187 612,187 627,187 643,187 658,187 674,187 689,187 704,187 720,167 735,167 751,187 766,167 781,187 797,187 812,137 827,187 843,187 858,187 874,187 889,147 904,187 920,177 935,67 951,187 966,187"/>
 </svg>
