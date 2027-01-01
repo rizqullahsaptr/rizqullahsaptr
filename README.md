@@ -138,8 +138,8 @@ Aplikasi PHP dengan tiga modul untuk mengelola produk, kampanye, dan laporan.
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/kontribusi-mobile.svg">
-  <img src="assets/kontribusi.svg" width="100%" alt="49 kontribusi dari 2 November 2026 sampai 31 Desember 2026">
+  <img src="assets/kontribusi.svg" width="100%" alt="49 kontribusi dari 3 November 2026 sampai 1 Januari 2027">
 </picture>
 
-<sub>Data GitHub per 31 Desember 2026 &nbsp; ·&nbsp; [Lihat semua repositori](https://github.com/rizqullahsaptr?tab=repositories)</sub>
+<sub>Data GitHub per 1 Januari 2027 &nbsp; ·&nbsp; [Lihat semua repositori](https://github.com/rizqullahsaptr?tab=repositories)</sub>
 <!-- profile-stats:end -->
